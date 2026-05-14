@@ -1,0 +1,191 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hervi Portfolio</title>
+
+    <link rel="icon" href="data:,">
+
+    <link rel="stylesheet" href="{% static 'portfolio/style.css' %}">
+
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+
+    <nav class="navbar">
+
+    <div class="logo">
+        HP
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+    <div class="bg-animation"></div>
+    <div class="bg-animation2"></div>
+
+    <section class="hero hidden" id="home">
+
+        <h1>HERVI PATEL</h1>
+
+        <p id="typing-text"></p>
+
+        <div class="hero-buttons">
+
+    <a href="#projects" class="hero-btn">
+        Explore Portfolio
+    </a>
+
+    <a href="{% static 'portfolio/resume/resume.pdf' %}"
+       class="hero-btn"
+       download>
+
+        Download Resume
+
+    </a>
+
+</div>
+
+    </section>
+
+    <section class="about hidden" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am a creative tech enthusiast passionate about Data Analytics,
+        UI/UX Design, Python, and AI-powered tools.
+        I enjoy building modern futuristic web experiences and dashboards.
+    </p>
+
+</section>
+
+<section class="skills hidden" id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Data Analytics</h3>
+            <p>Python, Excel, Power BI, SQL basics</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>UI/UX Design</h3>
+            <p>Figma, wireframing, modern UI design thinking</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Basic scripting, Django, automation concepts</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>AI Tools</h3>
+            <p>ChatGPT, automation tools, productivity workflows</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="projects hidden" id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Web Kiosk System</h3>
+            <p>Django-based food ordering system with admin, chef & customer panels.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Movie Ticket Booking</h3>
+            <p>Seat selection, booking system, and user authentication.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Medicare Management</h3>
+            <p>Hospital management system with patient records and appointments.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Quiz System</h3>
+            <p>Online quiz platform with scoring and result tracking.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact hidden" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input 
+type="text" 
+name="name" 
+placeholder="Your Name"
+autocomplete="name"
+required>
+
+<input 
+type="email" 
+name="email" 
+placeholder="Your Email"
+autocomplete="email"
+required>
+
+<textarea 
+name="message" 
+placeholder="Your Message"
+autocomplete="off"
+required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+ <footer class="footer">
+
+    <h2>Connect With Me</h2>
+
+    <div class="social-links">
+
+        <a href="https://github.com/Hervi-Patel" target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/hervi-baria-ba3867392" target="_blank">LinkedIn</a>
+
+        <a href="https://www.instagram.com/hervi_j_01?igsh=MWlyNWRndHM3NDVqYg%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+
+        <a href="mailto:hervijpatel2352@gmail.com" target="_blank">Email</a>
+
+    </div>
+
+    <p class="footer-text">
+        © 2026 Hervi Patel | Futuristic Portfolio
+    </p>
+
+</footer>
+
+<script src="{% static 'portfolio/script.js' %}"></script>
+</body>
+</html>
